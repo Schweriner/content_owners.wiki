@@ -8,7 +8,7 @@ This TYPO3 extension makes it possible to assign an owner to individual content 
 
 ## Configuration
 
-By default, the extension automatically implements the new functionality for tt_content. The new database field "tx_contentowner_owner" is defined as "exclude" in the TCA. So that non-admins can also see and set the field, you must also be allowed to do so in your user group.
+By default, the extension automatically implements the new functionality for tt_content. The new database field "tx_contentowner_owner" is defined as "exclude" in the TCA. So that non-admins can also see and set the field, you must also allow this field in the user-group access rights.
 
 The extension currently provides three options in the extension configuration (in the backend via Extension Settings):
 
