@@ -15,6 +15,7 @@ The extension currently provides three options in the extension configuration (i
 * **autoEnableForTtcontent**: With this you can disable that the extension will automatically add the restrictions to tt_content. Default: ON
 * **selfAssignRestriction**: This option toggles if a user can only assign content elements to himself or even other non-admins. Default: Users can select any user as owner
 * **autoAssignToNonAdmins**: This option toggles if users will be automatically assigned as owner when creating a new record. Default: Off
+* **hideUnassignedRows**: (Since 1.1.0) This option toggles if users are able to see records in the recordlist which are not assigned to themself. Default: Off
 
 ## Use for any other record
 
